@@ -1126,7 +1126,7 @@ lbool Solver::solve_()
     learntsize_adjust_cnt     = (int)learntsize_adjust_confl;
     lbool   status            = l_Undef;
 
-    if (verbosity >= 1)
+    if (verbosity >= 2)
         printf("c ======================[ COMiniSatPS search starting  ]========================\n");
 
     add_tmp.clear();
